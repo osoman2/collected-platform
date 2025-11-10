@@ -1,0 +1,16 @@
+export const Icons = {
+  ChevronDown: () => <span>▼</span>,
+  ChevronRight: () => <span>▶</span>,
+  ChevronUp: () => <span>▲</span>,
+  MoreHorizontal: () => <span>⋯</span>,
+  ArrowLeft: () => <span>←</span>,
+  ArrowRight: () => <span>→</span>,
+  Check: () => <span>✓</span>,
+  Search: () => <span>🔍</span>,
+  Circle: () => <span>●</span>,
+  X: () => <span>✕</span>,
+  Minus: () => <span>−</span>,
+  GripVertical: () => <span>⋮⋮</span>,
+  PanelLeft: () => <span>◀</span>,
+  Loader: () => <span>⟳</span>,
+}
